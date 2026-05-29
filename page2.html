@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eyad</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    body{
+
+      height:100vh;
+
+      display:flex;
+
+      justify-content:center;
+
+      align-items:center;
+
+      overflow:hidden;
+
+      background:linear-gradient(
+      -45deg,
+      #2b2b2b,
+      #3a3a3a,
+      #4a4a4a,
+      #2b2b2b
+      );
+
+      background-size:400% 400%;
+
+      animation:bg 10s ease infinite;
+
+      color:white;
+    }
+
+    @keyframes bg{
+
+      0%{
+        background-position:0% 50%;
+      }
+
+      50%{
+        background-position:100% 50%;
+      }
+
+      100%{
+        background-position:0% 50%;
+      }
+
+    }
+
+    .card{
+
+      width:380px;
+
+      padding:40px;
+
+      border-radius:25px;
+
+      background:rgba(255,255,255,0.05);
+
+      backdrop-filter:blur(12px);
+
+      text-align:center;
+
+      box-shadow:0 0 35px rgba(0,0,0,0.8);
+
+      animation:float 3s ease-in-out infinite;
+    }
+
+    @keyframes float{
+
+      0%{
+        transform:translateY(0px);
+      }
+
+      50%{
+        transform:translateY(-10px);
+      }
+
+      100%{
+        transform:translateY(0px);
+      }
+
+    }
+
+    .pfp{
+
+      width:120px;
+
+      height:120px;
+
+      border-radius:50%;
+
+      margin:auto;
+
+      margin-bottom:25px;
+
+      border:4px solid #d9d9d9;
+
+      background:url("https://i.pinimg.com/736x/a8/09/84/a80984201ff8cc6ab381f4b7b68875ea.jpg");
+
+      background-size:cover;
+
+      background-position:center;
+
+      box-shadow:0 0 20px rgba(255,255,255,0.3);
+
+    }
+
+    h1{
+
+      font-size:42px;
+
+      color:#e6e6e6;
+
+      margin-bottom:25px;
+
+      text-shadow:0 0 10px rgba(255,255,255,0.3);
+
+    }
+
+    .social{
+
+      display:block;
+
+      text-decoration:none;
+
+      color:white;
+
+      background:rgba(255,255,255,0.08);
+
+      padding:16px;
+
+      margin:14px 0;
+
+      border-radius:15px;
+
+      transition:0.3s;
+
+      font-size:18px;
+
+      font-weight:bold;
+
+      border:1px solid rgba(255,255,255,0.1);
+
+    }
+
+    .social:hover{
+
+      background:white;
+
+      color:black;
+
+      transform:scale(1.05);
+
+      box-shadow:0 0 20px rgba(255,255,255,0.4);
+
+    }
+
+    .footer{
+
+      margin-top:25px;
+
+      color:#888;
+
+      font-size:14px;
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="pfp"></div>
+
+    <h1>Eyad</h1>
+
+    <a class="social" href="https://discord.com" target="_blank">
+      🎮 Discord
+    </a>
+
+    <a class="social" href="https://roblox.com" target="_blank">
+      👾 Roblox
+    </a>
+
+    <a class="social" href="https://tiktok.com" target="_blank">
+      🎵 TikTok
+    </a>
+
+    <a class="social" href="https://instagram.com" target="_blank">
+      📸 Instagram
+    </a>
+
+    <div class="footer">
+      Made By Eyad
+    </div>
+
+  </div>
+
+</body>
+
+</html>

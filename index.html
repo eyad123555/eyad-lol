@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eyad</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    body{
+
+      height:100vh;
+
+      display:flex;
+
+      justify-content:center;
+
+      align-items:center;
+
+      overflow:hidden;
+
+      background:linear-gradient(
+      -45deg,
+      #1f1f1f,
+      #2d2d2d,
+      #3d3d3d,
+      #1f1f1f
+      );
+
+      background-size:400% 400%;
+
+      animation:bg 10s ease infinite;
+
+      color:white;
+    }
+
+    @keyframes bg{
+
+      0%{
+        background-position:0% 50%;
+      }
+
+      50%{
+        background-position:100% 50%;
+      }
+
+      100%{
+        background-position:0% 50%;
+      }
+
+    }
+
+    .card{
+
+      width:420px;
+
+      padding:50px;
+
+      border-radius:30px;
+
+      background:rgba(255,255,255,0.05);
+
+      backdrop-filter:blur(12px);
+
+      text-align:center;
+
+      box-shadow:0 0 40px rgba(0,0,0,0.8);
+
+      animation:float 3s ease-in-out infinite;
+    }
+
+    @keyframes float{
+
+      0%{
+        transform:translateY(0px);
+      }
+
+      50%{
+        transform:translateY(-10px);
+      }
+
+      100%{
+        transform:translateY(0px);
+      }
+
+    }
+
+    h1{
+
+      font-size:55px;
+
+      color:white;
+
+      margin-bottom:15px;
+
+      text-shadow:0 0 15px rgba(255,255,255,0.3);
+
+    }
+
+    p{
+
+      color:#bdbdbd;
+
+      margin-bottom:35px;
+
+      font-size:18px;
+
+    }
+
+    button{
+
+      width:100%;
+
+      padding:18px;
+
+      border:none;
+
+      border-radius:16px;
+
+      background:white;
+
+      color:black;
+
+      font-size:20px;
+
+      font-weight:bold;
+
+      cursor:pointer;
+
+      transition:0.3s;
+
+    }
+
+    button:hover{
+
+      transform:scale(1.05);
+
+      box-shadow:0 0 20px rgba(255,255,255,0.4);
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <h1>Eyad</h1>
+
+    <p>
+      Click Below To Enter
+    </p>
+
+    <button onclick="enterSite()">
+      Enter
+    </button>
+
+  </div>
+
+  <script>
+
+    function enterSite(){
+
+      setTimeout(function(){
+
+        window.location.href = "page2.html";
+
+      },1500);
+
+    }
+
+  </script>
+
+</body>
+
+</html>
